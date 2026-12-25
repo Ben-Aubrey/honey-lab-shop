@@ -1,0 +1,307 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Services — Honey Lab</title>
+  <meta name="description" content="Raw honey sourcing, bee care and colony support, natural honey products, tastings, gifting and pollination partnerships." />
+  <meta name="theme-color" content="#f7c63f" />
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 28 28'%3E%3Cpath d='M14 1.8 24.6 8v12L14 26.2 3.4 20V8Z' fill='%232A1D0C'/%3E%3Cpath d='M14 7.4 19.6 10.7v6.6L14 20.6 8.4 17.3v-6.6Z' fill='%23F8C73E'/%3E%3Ccircle cx='14' cy='14' r='2.4' fill='%232A1D0C'/%3E%3C/svg%3E" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400;9..144,500;9..144,600&family=Inter:wght@400;500;600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="/styles.css" />
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+  <div class="scroll-bar" aria-hidden="true"></div>
+
+  <header class="nav" id="nav">
+    <div class="nav-inner">
+      
+      <a class="brand" href="/" aria-label="Honey Lab home">
+        <svg class="brand-mark" viewBox="0 0 28 28" aria-hidden="true">
+          <path d="M14 1.8 24.6 8v12L14 26.2 3.4 20V8Z" fill="#2A1D0C" />
+          <path d="M14 7.4 19.6 10.7v6.6L14 20.6 8.4 17.3v-6.6Z" fill="#F8C73E" />
+          <circle cx="14" cy="14" r="2.4" fill="#2A1D0C" />
+        </svg>
+        <span>HONEY&nbsp;LAB</span>
+      </a>
+
+      <nav class="nav-links" aria-label="Main">
+        <a href="/">Home</a>
+        <a href="/shop">Shop</a>
+        <a href="/services" class="is-active" aria-current="page">Services</a>
+        <a href="/bee-farm">Bee Farm</a>
+        <a href="/about">Our Story</a>
+        <a href="/journal">Journal</a>
+        <a href="/contact">Contact</a>
+      </nav>
+
+      <div class="nav-actions">
+        <button class="icon-btn cart-btn" id="cartBtn" type="button" aria-label="Open cart">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 8h14l-1.2 11.2a1.5 1.5 0 0 1-1.5 1.3H7.7a1.5 1.5 0 0 1-1.5-1.3Z" /><path d="M8.5 8V6.5a3.5 3.5 0 0 1 7 0V8" /></svg>
+          <span class="cart-count" id="cartCount" hidden>0</span>
+        </button>
+        <a class="btn btn-dark btn-sm nav-cta" href="/shop">Shop now</a>
+        <button class="menu-btn" id="menuBtn" type="button" aria-label="Open menu" aria-expanded="false" aria-controls="mobileMenu">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16" /></svg>
+        </button>
+      </div>
+    </div>
+    <nav class="mobile-menu" id="mobileMenu" aria-label="Mobile" hidden>
+      <a href="/">Home</a>
+      <a href="/shop">Shop</a>
+      <a href="/services" class="is-active" aria-current="page">Services</a>
+      <a href="/bee-farm">Bee Farm</a>
+      <a href="/about">Our Story</a>
+      <a href="/journal">Journal</a>
+      <a href="/contact">Contact</a>
+      <a class="btn btn-dark" href="/shop">Shop now <svg viewBox="0 0 20 20" aria-hidden="true"><path d="M3 10h13M11 5l5 5-5 5" /></svg></a>
+    </nav>
+  </header>
+
+  <div class="order-banner" id="orderBanner" role="status" aria-live="polite" hidden>
+    <span class="order-banner-text" id="orderBannerText"></span>
+    <button class="order-banner-close" id="orderBannerClose" type="button" aria-label="Close message">×</button>
+  </div>
+
+  <main id="main">
+    <section class="page-hero">
+      <div class="container page-hero-inner">
+        <nav class="crumbs" aria-label="Breadcrumb">
+          <a href="/">Home</a><span aria-hidden="true">/</span><span aria-current="page">Services</span>
+        </nav>
+        <p class="eyebrow" data-reveal>What we do</p>
+        <h1 class="page-title" data-reveal style="--d:.06s">Services</h1>
+        <p class="page-lead" data-reveal style="--d:.12s">Small-batch honey, healthy hives and handmade goods. Here is what we do, and how we can work with you.</p>
+        <figure class="page-media" data-reveal style="--d:.16s">
+          <img src="/assets/tasting.webp" alt="A honey tasting table with three jars of honey, bread and a wooden dipper" width="1248" height="832" />
+        </figure>
+      </div>
+    </section>
+
+    <section class="section section--tight" id="core">
+      <div class="container">
+      <article class="service-row split" id="raw-honey">
+        <figure class="split-media" data-reveal>
+          <img src="/assets/comb-macro.webp" alt="Close-up of fresh golden honeycomb with honey dripping from the cells" width="1248" height="832" loading="lazy" />
+        </figure>
+        <div class="split-copy" data-reveal style="--d:.08s">
+          <p class="eyebrow">Service 01</p>
+          <span class="svc-ico"><svg viewBox="0 0 28 28" aria-hidden="true"><path d="M14 4c4 4.8 7 8.4 7 12a7 7 0 0 1-14 0c0-3.6 3-7.2 7-12Z" /><path d="M10.5 16.5c.3 2 1.6 3.3 3.5 3.7" /></svg></span>
+          <h2>Raw Honey Sourcing</h2>
+          <p>We harvest in small batches from mountain meadows, then cold-extract every comb the same day.</p>
+          <p>Each batch is tasted, rested and poured by hand. We never heat the honey and never fine-filter it, so the pollen, enzymes and meadow aroma stay in the jar.</p>
+          <ul class="feature-list">
+              <li><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="11" fill="#f7c63f"/><path d="m7.5 12.4 3.2 3.2 5.8-6.4" fill="none" stroke="#2a1d0c" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg><span>Single-meadow or single-apiary batches</span></li>
+              <li><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="11" fill="#f7c63f"/><path d="m7.5 12.4 3.2 3.2 5.8-6.4" fill="none" stroke="#2a1d0c" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg><span>Cold-extracted within 24 hours of harvest</span></li>
+              <li><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="11" fill="#f7c63f"/><path d="m7.5 12.4 3.2 3.2 5.8-6.4" fill="none" stroke="#2a1d0c" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg><span>Batch code on every jar</span></li>
+              <li><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="11" fill="#f7c63f"/><path d="m7.5 12.4 3.2 3.2 5.8-6.4" fill="none" stroke="#2a1d0c" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg><span>No additives, ever</span></li>
+            </ul>
+          <a class="text-link" href="/shop">See the collection <svg viewBox="0 0 20 20" aria-hidden="true"><path d="M3 10h13M11 5l5 5-5 5" /></svg></a>
+        </div>
+      </article>
+      <article class="service-row split is-reverse" id="bee-care">
+        <figure class="split-media" data-reveal>
+          <img src="/assets/beekeeper.webp" alt="A beekeeper in a cream suit holding a honeycomb frame beside wooden hives in a meadow" width="1248" height="832" loading="lazy" />
+        </figure>
+        <div class="split-copy" data-reveal style="--d:.08s">
+          <p class="eyebrow">Service 02</p>
+          <span class="svc-ico"><svg viewBox="0 0 28 28" aria-hidden="true"><path d="M14 3.5 23 8.6v10.2L14 24 5 18.8V8.6Z" /><path d="M14 9.5v9M10 14h8" /></svg></span>
+          <h2>Bee Care & Colony</h2>
+          <p>Our beekeepers check each hive every week and always leave enough honey for the bees to winter well.</p>
+          <p>Healthy colonies make honest honey. We keep our hives in quiet places with clean forage, and we plan every harvest around the needs of the bees.</p>
+          <ul class="feature-list">
+              <li><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="11" fill="#f7c63f"/><path d="m7.5 12.4 3.2 3.2 5.8-6.4" fill="none" stroke="#2a1d0c" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg><span>Weekly hive checks through the season</span></li>
+              <li><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="11" fill="#f7c63f"/><path d="m7.5 12.4 3.2 3.2 5.8-6.4" fill="none" stroke="#2a1d0c" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg><span>No routine chemical treatments</span></li>
+              <li><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="11" fill="#f7c63f"/><path d="m7.5 12.4 3.2 3.2 5.8-6.4" fill="none" stroke="#2a1d0c" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg><span>Honey always left for winter stores</span></li>
+              <li><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="11" fill="#f7c63f"/><path d="m7.5 12.4 3.2 3.2 5.8-6.4" fill="none" stroke="#2a1d0c" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg><span>Gentle, low-stress handling</span></li>
+            </ul>
+          <a class="text-link" href="/bee-farm">Visit the bee farm <svg viewBox="0 0 20 20" aria-hidden="true"><path d="M3 10h13M11 5l5 5-5 5" /></svg></a>
+        </div>
+      </article>
+      <article class="service-row split" id="natural-goods">
+        <figure class="split-media" data-reveal>
+          <img src="/assets/lab.webp" alt="Jars of honey on a wooden workbench in the Honey Lab" width="1248" height="832" loading="lazy" />
+        </figure>
+        <div class="split-copy" data-reveal style="--d:.08s">
+          <p class="eyebrow">Service 03</p>
+          <span class="svc-ico"><svg viewBox="0 0 28 28" aria-hidden="true"><path d="M8 10h12v9.5a3 3 0 0 1-3 3h-6a3 3 0 0 1-3-3Z" /><path d="M7 6.5h14M9.5 10c0-2 2-3 4.5-3s4.5 1 4.5 3" /></svg></span>
+          <h2>Natural Honey Products</h2>
+          <p>From whipped creamed honey to beeswax balms, we make simple goods with no additives or fillers.</p>
+          <p>Everything is made in our small lab behind the market stall. Short ingredient lists, glass jars, paper labels, and recipes we use at home.</p>
+          <ul class="feature-list">
+              <li><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="11" fill="#f7c63f"/><path d="m7.5 12.4 3.2 3.2 5.8-6.4" fill="none" stroke="#2a1d0c" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg><span>Creamed and whipped honey</span></li>
+              <li><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="11" fill="#f7c63f"/><path d="m7.5 12.4 3.2 3.2 5.8-6.4" fill="none" stroke="#2a1d0c" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg><span>Honeycomb cuts in season</span></li>
+              <li><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="11" fill="#f7c63f"/><path d="m7.5 12.4 3.2 3.2 5.8-6.4" fill="none" stroke="#2a1d0c" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg><span>Beeswax balms and candles</span></li>
+              <li><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="11" fill="#f7c63f"/><path d="m7.5 12.4 3.2 3.2 5.8-6.4" fill="none" stroke="#2a1d0c" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg><span>Simple recipes, short ingredient lists</span></li>
+            </ul>
+          <a class="text-link" href="/shop">Shop the products <svg viewBox="0 0 20 20" aria-hidden="true"><path d="M3 10h13M11 5l5 5-5 5" /></svg></a>
+        </div>
+      </article>
+      </div>
+    </section>
+
+    <section class="section section--alt" id="more">
+      <div class="container">
+        <div class="section-head" data-reveal>
+          <p class="eyebrow">More ways to work with us</p>
+          <h2 class="section-title">Beyond the jar</h2>
+          <svg class="squiggle" viewBox="0 0 140 12" aria-hidden="true"><path d="M2 8C25 2 45 12 70 6S115 2 138 7" /></svg>
+          <p class="section-sub">Tastings, gifts and hives for growers. Each one is planned by hand, in small numbers.</p>
+        </div>
+        <div class="svc-grid">
+          <article class="svc-card" data-reveal style="--d:.05s">
+            <div class="svc-top">
+              <span class="svc-ico">
+                <svg viewBox="0 0 28 28" aria-hidden="true"><path d="M5 12h18a9 9 0 0 1-18 0Z" /><path d="M14 4v4M9 23h10" /></svg>
+              </span>
+              <span class="svc-num">04</span>
+            </div>
+            <h3>Honey Tastings</h3>
+            <p>A guided tasting table for small groups, markets and team days. We bring three honeys, bread and tasting notes, and tell the story of each meadow.</p>
+            <a class="text-link" href="/contact">Enquire <svg viewBox="0 0 20 20" aria-hidden="true"><path d="M3 10h13M11 5l5 5-5 5" /></svg></a>
+          </article>
+          <article class="svc-card" data-reveal style="--d:.15s">
+            <div class="svc-top">
+              <span class="svc-ico">
+                <svg viewBox="0 0 28 28" aria-hidden="true"><rect x="4" y="10" width="20" height="13" rx="2" /><path d="M14 10v13M4 15h20M14 10c-3.5 0-5-1.2-5-3s2.5-2 5 3Zm0 0c3.5 0 5-1.2 5-3s-2.5-2-5 3Z" /></svg>
+              </span>
+              <span class="svc-num">05</span>
+            </div>
+            <h3>Gifting &amp; Wholesale</h3>
+            <p>Gift boxes for weddings, offices and family, plus café and bakery supply in small volumes. Tell us what you need and we will plan it together.</p>
+            <a class="text-link" href="/contact">Enquire <svg viewBox="0 0 20 20" aria-hidden="true"><path d="M3 10h13M11 5l5 5-5 5" /></svg></a>
+          </article>
+          <article class="svc-card" data-reveal style="--d:.25s">
+            <div class="svc-top">
+              <span class="svc-ico">
+                <svg viewBox="0 0 28 28" aria-hidden="true"><circle cx="14" cy="14" r="3" /><path d="M14 4c2.5 2.5 2.5 5.5 0 8M14 24c-2.5-2.5-2.5-5.5 0-8M4 14c2.5-2.5 5.5-2.5 8 0M24 14c-2.5 2.5-5.5 2.5-8 0" /></svg>
+              </span>
+              <span class="svc-num">06</span>
+            </div>
+            <h3>Pollination Partnerships</h3>
+            <p>Orchard and berry growers can host our hives for the season. We care for the colonies and share a simple report on pollinator activity.</p>
+            <a class="text-link" href="/contact">Enquire <svg viewBox="0 0 20 20" aria-hidden="true"><path d="M3 10h13M11 5l5 5-5 5" /></svg></a>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="how">
+      <div class="container">
+        <div class="section-head" data-reveal>
+          <p class="eyebrow">How we work</p>
+          <h2 class="section-title">Simple, from first note to handover</h2>
+          <svg class="squiggle" viewBox="0 0 140 12" aria-hidden="true"><path d="M2 8C25 2 45 12 70 6S115 2 138 7" /></svg>
+          <p class="section-sub">No long forms and no pressure. Most projects start with one short email.</p>
+        </div>
+        <div class="steps-grid">
+          <article class="step" data-reveal style="--d:.05s">
+            <span class="step-num">01</span>
+            <h3>A short conversation</h3>
+            <p>Tell us what you need by form or email. We reply with honest advice and a clear price.</p>
+          </article>
+          <article class="step" data-reveal style="--d:.12s">
+            <span class="step-num">02</span>
+            <h3>A simple plan</h3>
+            <p>We agree dates, amounts and who does what. Small orders need no long contract.</p>
+          </article>
+          <article class="step" data-reveal style="--d:.19s">
+            <span class="step-num">03</span>
+            <h3>The work</h3>
+            <p>We harvest, make or host the hives, and keep you updated at each step.</p>
+          </article>
+          <article class="step" data-reveal style="--d:.26s">
+            <span class="step-num">04</span>
+            <h3>Handover and follow-up</h3>
+            <p>You get the goods with tasting notes and batch details. We check in after.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section--flush">
+      <div class="container">
+        <div class="cta-band" data-reveal>
+          <div>
+            <p class="eyebrow">Have a project in mind</p>
+            <h2>Let us make something sweet together.</h2>
+            <p>Tell us what you need. We will reply with a plan, a price and the next free date.</p>
+          </div>
+          <div class="cta-actions">
+            <a class="btn btn-honey" href="/contact">Start a conversation <svg viewBox="0 0 20 20" aria-hidden="true"><path d="M3 10h13M11 5l5 5-5 5" /></svg></a>
+            <a class="btn btn-outline-light" href="/shop">See the honey</a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer" id="footer">
+    <div class="container footer-inner">
+      <div class="footer-brand">
+        
+      <a class="brand brand-light" href="/" aria-label="Honey Lab home">
+        <svg class="brand-mark" viewBox="0 0 28 28" aria-hidden="true">
+          <path d="M14 1.8 24.6 8v12L14 26.2 3.4 20V8Z" fill="#F8C73E" />
+          <path d="M14 7.4 19.6 10.7v6.6L14 20.6 8.4 17.3v-6.6Z" fill="#2A1D0C" />
+          <circle cx="14" cy="14" r="2.4" fill="#F8C73E" />
+        </svg>
+        <span>HONEY&nbsp;LAB</span>
+      </a>
+        <p>Raw honey from our own hives, made slowly and poured by hand.</p>
+      </div>
+      <div class="footer-col">
+        <h4>Explore</h4>
+        <a href="/">Home</a>
+        <a href="/shop">Shop</a>
+        <a href="/services">Services</a>
+        <a href="/bee-farm">Bee Farm</a>
+      </div>
+      <div class="footer-col">
+        <h4>Company</h4>
+        <a href="/about">Our Story</a>
+        <a href="/journal">Journal</a>
+        <a href="/contact">Contact</a>
+        <a href="/shop#faq">Shop FAQ</a>
+      </div>
+      <div class="footer-col">
+        <h4>Visit</h4>
+        <span class="footer-text">Meadow Market, 14 Elm Road</span>
+        <span class="footer-text">Open Fri to Sun, 9–5</span>
+        <a href="mailto:hello@honeylab.example">hello@honeylab.example</a>
+      </div>
+    </div>
+    <div class="container footer-bottom">
+      <span>© 2026 Honey Lab. All rights reserved.</span>
+      <span>Made with care, one jar at a time.</span>
+    </div>
+  </footer>
+
+  <!-- CART -->
+  <div class="cart-overlay" id="cartOverlay" hidden></div>
+  <aside class="cart-drawer" id="cartDrawer" role="dialog" aria-modal="true" aria-label="Your cart" aria-hidden="true">
+    <div class="cart-head">
+      <h2>Your cart</h2>
+      <button class="cart-close" id="cartClose" type="button" aria-label="Close cart">×</button>
+    </div>
+    <div class="cart-body">
+      <p class="cart-empty" id="cartEmpty">Your cart is empty. Add a jar of honey to get started.</p>
+      <ul class="cart-list" id="cartList"></ul>
+    </div>
+    <div class="cart-foot" id="cartFoot">
+      <div class="cart-total"><span>Subtotal</span><strong id="cartSubtotal">$0.00</strong></div>
+      <p class="cart-fine">Secure payment is handled by Stripe. You will get a receipt by email.</p>
+      <button class="btn btn-dark cart-checkout" id="checkoutBtn" type="button">
+        Checkout
+        <svg viewBox="0 0 20 20" aria-hidden="true"><path d="M3 10h13M11 5l5 5-5 5" /></svg>
+      </button>
+      <p class="cart-note" id="cartNote" role="status" aria-live="polite"></p>
+    </div>
+  </aside>
+
+  <script src="/script.js"></script>
+</body>
+</html>

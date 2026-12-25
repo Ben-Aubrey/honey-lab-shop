@@ -1,0 +1,467 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Honey Lab — The Art of Sweetness</title>
+  <meta name="description" content="Raw, small-batch honey from our own hives. Slow-poured, never heated, and traced to a single meadow." />
+  <meta name="theme-color" content="#f7c63f" />
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 28 28'%3E%3Cpath d='M14 1.8 24.6 8v12L14 26.2 3.4 20V8Z' fill='%232A1D0C'/%3E%3Cpath d='M14 7.4 19.6 10.7v6.6L14 20.6 8.4 17.3v-6.6Z' fill='%23F8C73E'/%3E%3Ccircle cx='14' cy='14' r='2.4' fill='%232A1D0C'/%3E%3C/svg%3E" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400;9..144,500;9..144,600&family=Inter:wght@400;500;600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="/styles.css" />
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+  <div class="scroll-bar" aria-hidden="true"></div>
+
+  <header class="nav" id="nav">
+    <div class="nav-inner">
+      
+      <a class="brand" href="/" aria-label="Honey Lab home">
+        <svg class="brand-mark" viewBox="0 0 28 28" aria-hidden="true">
+          <path d="M14 1.8 24.6 8v12L14 26.2 3.4 20V8Z" fill="#2A1D0C" />
+          <path d="M14 7.4 19.6 10.7v6.6L14 20.6 8.4 17.3v-6.6Z" fill="#F8C73E" />
+          <circle cx="14" cy="14" r="2.4" fill="#2A1D0C" />
+        </svg>
+        <span>HONEY&nbsp;LAB</span>
+      </a>
+
+      <nav class="nav-links" aria-label="Main">
+        <a href="/" class="is-active" aria-current="page">Home</a>
+        <a href="/shop">Shop</a>
+        <a href="/services">Services</a>
+        <a href="/bee-farm">Bee Farm</a>
+        <a href="/about">Our Story</a>
+        <a href="/journal">Journal</a>
+        <a href="/contact">Contact</a>
+      </nav>
+
+      <div class="nav-actions">
+        <button class="icon-btn cart-btn" id="cartBtn" type="button" aria-label="Open cart">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 8h14l-1.2 11.2a1.5 1.5 0 0 1-1.5 1.3H7.7a1.5 1.5 0 0 1-1.5-1.3Z" /><path d="M8.5 8V6.5a3.5 3.5 0 0 1 7 0V8" /></svg>
+          <span class="cart-count" id="cartCount" hidden>0</span>
+        </button>
+        <a class="btn btn-dark btn-sm nav-cta" href="/shop">Shop now</a>
+        <button class="menu-btn" id="menuBtn" type="button" aria-label="Open menu" aria-expanded="false" aria-controls="mobileMenu">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16" /></svg>
+        </button>
+      </div>
+    </div>
+    <nav class="mobile-menu" id="mobileMenu" aria-label="Mobile" hidden>
+      <a href="/" class="is-active" aria-current="page">Home</a>
+      <a href="/shop">Shop</a>
+      <a href="/services">Services</a>
+      <a href="/bee-farm">Bee Farm</a>
+      <a href="/about">Our Story</a>
+      <a href="/journal">Journal</a>
+      <a href="/contact">Contact</a>
+      <a class="btn btn-dark" href="/shop">Shop now <svg viewBox="0 0 20 20" aria-hidden="true"><path d="M3 10h13M11 5l5 5-5 5" /></svg></a>
+    </nav>
+  </header>
+
+  <div class="order-banner" id="orderBanner" role="status" aria-live="polite" hidden>
+    <span class="order-banner-text" id="orderBannerText"></span>
+    <button class="order-banner-close" id="orderBannerClose" type="button" aria-label="Close message">×</button>
+  </div>
+
+  <main id="main">
+    <section class="hero" id="hero">
+      <div class="hero-bg" aria-hidden="true">
+        <span class="hex hex-1"></span>
+        <span class="hex hex-2"></span>
+        <span class="hex hex-3"></span>
+        <span class="glow"></span>
+      </div>
+
+      <div class="hero-inner">
+        <div class="hero-copy">
+          <p class="eyebrow">The Art of Sweetness</p>
+          <h1 class="hero-title">HONEY LAB</h1>
+          <p class="hero-sub">
+            Raw, small-batch honey from our own hives. Every jar is slow-poured,
+            never heated, and traced to a single meadow.
+          </p>
+          <div class="hero-cta">
+            <a class="btn btn-dark" href="/shop">
+              Shop Now
+              <svg viewBox="0 0 20 20" aria-hidden="true"><path d="M3 10h13M11 5l5 5-5 5" /></svg>
+            </a>
+            <a class="btn btn-ghost" href="/about">Our Story</a>
+          </div>
+          <ul class="hero-facts">
+            <li><span class="dot"></span>100% Raw</li>
+            <li><span class="dot"></span>Single Origin</li>
+            <li><span class="dot"></span>Small Batch</li>
+          </ul>
+        </div>
+
+        <div class="hero-stage" id="heroStage" aria-hidden="true">
+          <div class="layer layer-comb" data-speed="0.34">
+            <img src="/assets/comb.webp" alt="" width="592" height="721" />
+          </div>
+          <div class="layer layer-jar" data-speed="0.14">
+            <img src="/assets/jar.webp" alt="" width="880" height="1141" />
+          </div>
+          <div class="layer layer-bee" data-speed="0.5">
+            <img src="/assets/bee.webp" alt="" width="721" height="521" />
+          </div>
+          <div class="layer layer-badge" data-speed="0.66">
+            <div class="badge-card">
+              <span class="badge-ico">
+                <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3c3.6 4.2 6 7.3 6 10.3A6 6 0 0 1 6 13.3C6 10.3 8.4 7.2 12 3Z" /></svg>
+              </span>
+              <span>
+                <strong>Raw &amp; unfiltered</strong>
+                <small>Cold-extracted in small batches</small>
+              </span>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <a class="scroll-cue" href="#standard" aria-label="Scroll to the Honey Lab standard">
+        <span class="mouse"><i></i></span>
+        <span>Scroll to explore</span>
+      </a>
+    </section>
+
+    <!-- STANDARD -->
+    <section class="section" id="standard">
+      <div class="container split">
+        <figure class="split-media" data-reveal>
+          <img src="/assets/pour.webp" alt="Golden honey drizzling from a wooden dipper into a glass jar" width="1248" height="832" loading="lazy" />
+        </figure>
+        <div class="split-copy" data-reveal style="--d:.08s">
+          <p class="eyebrow">The Honey Lab standard</p>
+          <h2>Raw honey, the way the hive made it</h2>
+          <p>We keep every step small and slow. The bees do the hard work. Our job is to protect it: no heat, no fine filters, no flavours added.</p>
+          <ul class="feature-list">
+              <li><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="11" fill="#f7c63f"/><path d="m7.5 12.4 3.2 3.2 5.8-6.4" fill="none" stroke="#2a1d0c" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg><span><strong>Never heated.</strong> Honey is extracted and poured at room temperature.</span></li>
+              <li><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="11" fill="#f7c63f"/><path d="m7.5 12.4 3.2 3.2 5.8-6.4" fill="none" stroke="#2a1d0c" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg><span><strong>Single-meadow trace.</strong> Every batch records the meadow and the harvest week.</span></li>
+              <li><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="11" fill="#f7c63f"/><path d="m7.5 12.4 3.2 3.2 5.8-6.4" fill="none" stroke="#2a1d0c" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg><span><strong>Small batches.</strong> We date and number each pour, so nothing sits on a shelf for years.</span></li>
+              <li><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="11" fill="#f7c63f"/><path d="m7.5 12.4 3.2 3.2 5.8-6.4" fill="none" stroke="#2a1d0c" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg><span><strong>Glass, not plastic.</strong> Jars are easy to recycle and keep the flavour clean.</span></li>
+            </ul>
+          <a class="text-link" href="/about">Read our story <svg viewBox="0 0 20 20" aria-hidden="true"><path d="M3 10h13M11 5l5 5-5 5" /></svg></a>
+        </div>
+      </div>
+    </section>
+
+    <!-- SERVICES PREVIEW -->
+    <section class="section services" id="services">
+      <div class="container">
+        <div class="section-head" data-reveal>
+          <p class="eyebrow">What we do</p>
+          <h2 class="section-title">Premium Services</h2>
+          <svg class="squiggle" viewBox="0 0 140 12" aria-hidden="true"><path d="M2 8C25 2 45 12 70 6S115 2 138 7" /></svg>
+          <p class="section-sub">
+            Three simple promises: honest honey, healthy hives, and goods made by hand.
+          </p>
+        </div>
+
+        <div class="svc-grid">
+          <article class="svc-card" data-reveal style="--d:.05s">
+            <div class="svc-top">
+              <span class="svc-ico">
+                <svg viewBox="0 0 28 28" aria-hidden="true"><path d="M14 4c4 4.8 7 8.4 7 12a7 7 0 0 1-14 0c0-3.6 3-7.2 7-12Z" /><path d="M10.5 16.5c.3 2 1.6 3.3 3.5 3.7" /></svg>
+              </span>
+              <span class="svc-num">01</span>
+            </div>
+            <h3>Raw Honey Sourcing</h3>
+            <p>We harvest in small batches from mountain meadows, then cold-extract every comb the same day.</p>
+            <a class="text-link" href="/services#raw-honey">Explore <svg viewBox="0 0 20 20" aria-hidden="true"><path d="M3 10h13M11 5l5 5-5 5" /></svg></a>
+          </article>
+
+          <article class="svc-card" data-reveal style="--d:.15s">
+            <div class="svc-top">
+              <span class="svc-ico">
+                <svg viewBox="0 0 28 28" aria-hidden="true"><path d="M14 3.5 23 8.6v10.2L14 24 5 18.8V8.6Z" /><path d="M14 9.5v9M10 14h8" /></svg>
+              </span>
+              <span class="svc-num">02</span>
+            </div>
+            <h3>Bee Care &amp; Colony</h3>
+            <p>Our beekeepers check each hive every week and always leave enough honey for the bees to winter well.</p>
+            <a class="text-link" href="/bee-farm">Explore <svg viewBox="0 0 20 20" aria-hidden="true"><path d="M3 10h13M11 5l5 5-5 5" /></svg></a>
+          </article>
+
+          <article class="svc-card" data-reveal style="--d:.25s">
+            <div class="svc-top">
+              <span class="svc-ico">
+                <svg viewBox="0 0 28 28" aria-hidden="true"><path d="M8 10h12v9.5a3 3 0 0 1-3 3h-6a3 3 0 0 1-3-3Z" /><path d="M7 6.5h14M9.5 10c0-2 2-3 4.5-3s4.5 1 4.5 3" /></svg>
+              </span>
+              <span class="svc-num">03</span>
+            </div>
+            <h3>Natural Honey Products</h3>
+            <p>From whipped creamed honey to beeswax balms, we make simple goods with no additives or fillers.</p>
+            <a class="text-link" href="/shop">Explore <svg viewBox="0 0 20 20" aria-hidden="true"><path d="M3 10h13M11 5l5 5-5 5" /></svg></a>
+          </article>
+        </div>
+
+        <div class="svc-strip" data-reveal style="--d:.1s">
+          <div><strong>12</strong><span>Meadow sites</span></div>
+          <div><strong>480+</strong><span>Healthy hives</span></div>
+          <div><strong>0</strong><span>Additives added</span></div>
+          <div><strong>24h</strong><span>From hive to jar</span></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- FLOWER POLLINATING -->
+    <section class="flower" id="flower">
+      <div class="flower-media" data-speed="0.18" data-self>
+        <img src="/assets/flower.webp" alt="A honeybee hovering over a pink cosmos flower in a sunlit meadow" width="1392" height="752" loading="lazy" />
+      </div>
+      <div class="flower-inner">
+        <div class="flower-copy">
+          <p class="eyebrow" data-reveal>From flower to hive</p>
+          <h2 class="flower-title" data-reveal style="--d:.08s">Flower<br />pollinating</h2>
+          <p data-reveal style="--d:.16s">
+            A single hive can visit two million flowers in one day. That slow,
+            patient work is what gives our honey its meadow taste.
+          </p>
+          <a class="btn btn-dark" href="/bee-farm" data-reveal style="--d:.24s">
+            Visit the bee farm
+            <svg viewBox="0 0 20 20" aria-hidden="true"><path d="M3 10h13M11 5l5 5-5 5" /></svg>
+          </a>
+        </div>
+        <div class="flower-chip" data-reveal style="--d:.3s">
+          <span class="chip-ico">
+            <svg viewBox="0 0 28 28" aria-hidden="true"><path d="M14 3.5 23 8.6v10.2L14 24 5 18.8V8.6Z" /><circle cx="14" cy="14" r="3" /></svg>
+          </span>
+          <span><strong>2,000,000</strong><small>flowers visited per hive, per day</small></span>
+        </div>
+      </div>
+    </section>
+
+    <!-- FEATURED HONEY -->
+    <section class="section honey" id="honey">
+      <div class="container">
+        <div class="section-head" data-reveal>
+          <p class="eyebrow">Our collection</p>
+          <h2 class="section-title">Premium Honey</h2>
+          <svg class="squiggle" viewBox="0 0 140 12" aria-hidden="true"><path d="M2 8C25 2 45 12 70 6S115 2 138 7" /></svg>
+          <p class="section-sub">Slow-poured, golden, and ready for your table.</p>
+        </div>
+
+        <figure class="honey-media" data-reveal style="--d:.1s">
+          <div class="honey-media-inner" data-speed="0.1" data-self>
+            <img src="/assets/jars.webp" alt="Glass jars of golden honey with a bee on one lid and a honey dipper drizzling honey" width="1392" height="752" loading="lazy" />
+          </div>
+        </figure>
+
+        <div class="product-grid" id="productGrid" data-limit="3" aria-live="polite">
+          <p class="product-loading">Loading honey…</p>
+        </div>
+
+        <div class="stack-cta">
+          <a class="btn btn-dark" href="/shop">View the full collection <svg viewBox="0 0 20 20" aria-hidden="true"><path d="M3 10h13M11 5l5 5-5 5" /></svg></a>
+        </div>
+      </div>
+    </section>
+
+    <!-- PROCESS -->
+    <section class="section" id="process">
+      <div class="container">
+        <div class="section-head" data-reveal>
+          <p class="eyebrow">From hive to jar</p>
+          <h2 class="section-title">Four slow steps. Nothing added.</h2>
+          <svg class="squiggle" viewBox="0 0 140 12" aria-hidden="true"><path d="M2 8C25 2 45 12 70 6S115 2 138 7" /></svg>
+          <p class="section-sub">Good honey is mostly patience. Here is what happens between the meadow and your table.</p>
+        </div>
+        <div class="steps-grid">
+          <article class="step" data-reveal style="--d:.05s">
+            <span class="step-num">01</span>
+            <h3>Harvest at dawn</h3>
+            <p>We lift frames early, while the hive is calm and the honey is cool.</p>
+          </article>
+          <article class="step" data-reveal style="--d:.12s">
+            <span class="step-num">02</span>
+            <h3>Cold extraction</h3>
+            <p>Frames spin in a steel extractor. No heat, so the pollen and aroma stay in.</p>
+          </article>
+          <article class="step" data-reveal style="--d:.19s">
+            <span class="step-num">03</span>
+            <h3>Rest and pour</h3>
+            <p>Honey settles in steel tanks, then we pour it by hand in small batches.</p>
+          </article>
+          <article class="step" data-reveal style="--d:.26s">
+            <span class="step-num">04</span>
+            <h3>Jar, seal, record</h3>
+            <p>Each jar gets a batch code that shows the meadow and the harvest week.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- TESTIMONIALS -->
+    <section class="section section--alt" id="words">
+      <div class="container">
+        <div class="section-head" data-reveal>
+          <p class="eyebrow">Kind words</p>
+          <h2 class="section-title">Loved at tables across the valley</h2>
+          <svg class="squiggle" viewBox="0 0 140 12" aria-hidden="true"><path d="M2 8C25 2 45 12 70 6S115 2 138 7" /></svg>
+          <p class="section-sub">What customers tell us after the first jar.</p>
+        </div>
+        <div class="quote-grid">
+          <article class="quote-card" data-reveal style="--d:.05s">
+            <span class="stars" aria-hidden="true">★★★★★</span>
+            <span class="sr-only">Rated 5 out of 5.</span>
+            <blockquote>“The wildflower jar tastes like a summer field. I have stopped buying supermarket honey.”</blockquote>
+            <div class="quote-who">
+              <span class="avatar" aria-hidden="true">MR</span>
+              <span><strong>Maya R.</strong><small>Home baker</small></span>
+            </div>
+          </article>
+          <article class="quote-card" data-reveal style="--d:.13s">
+            <span class="stars" aria-hidden="true">★★★★★</span>
+            <span class="sr-only">Rated 5 out of 5.</span>
+            <blockquote>“Creamed honey on warm sourdough is a small daily ritual in our café. Guests always ask about it.”</blockquote>
+            <div class="quote-who">
+              <span class="avatar" aria-hidden="true">DO</span>
+              <span><strong>Daniel O.</strong><small>Café owner</small></span>
+            </div>
+          </article>
+          <article class="quote-card" data-reveal style="--d:.21s">
+            <span class="stars" aria-hidden="true">★★★★★</span>
+            <span class="sr-only">Rated 5 out of 5.</span>
+            <blockquote>“The honeycomb cut arrived perfect, and the parcel felt like a gift, not an order.”</blockquote>
+            <div class="quote-who">
+              <span class="avatar" aria-hidden="true">PS</span>
+              <span><strong>Priya S.</strong><small>Gift box customer</small></span>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- JOURNAL PREVIEW -->
+    <section class="section" id="journal">
+      <div class="container">
+        <div class="section-head" data-reveal>
+          <p class="eyebrow">The Journal</p>
+          <h2 class="section-title">Notes from the meadow</h2>
+          <svg class="squiggle" viewBox="0 0 140 12" aria-hidden="true"><path d="M2 8C25 2 45 12 70 6S115 2 138 7" /></svg>
+          <p class="section-sub">Short reads about honey, bees and the kitchen.</p>
+        </div>
+        <div class="journal-grid journal-grid--three">
+          <a class="journal-card" href="/journal#crystallised" data-reveal>
+            <div class="journal-card-media">
+              <img src="/assets/pour.webp" alt="Golden honey being poured into a glass jar" width="1248" height="832" loading="lazy" />
+            </div>
+            <div class="journal-card-body">
+              <p class="journal-meta">Kitchen notes · May 2026 · 4 min read</p>
+              <h3>Crystallised honey is not a mistake</h3>
+              <p>Crystals are a sign of real honey, not a fault. Here is why it happens and how to soften a jar in minutes.</p>
+            </div>
+          </a>
+          <a class="journal-card" href="/journal#one-meadow" data-reveal>
+            <div class="journal-card-media">
+              <img src="/assets/meadow.webp" alt="Wildflower meadow with wooden beehives at golden hour" width="1248" height="832" loading="lazy" />
+            </div>
+            <div class="journal-card-body">
+              <p class="journal-meta">Sourcing · April 2026 · 5 min read</p>
+              <h3>What single-meadow really means</h3>
+              <p>One jar, one place, one season. We explain how every batch stays traceable from flower to label.</p>
+            </div>
+          </a>
+          <a class="journal-card" href="/journal#pairing" data-reveal>
+            <div class="journal-card-media">
+              <img src="/assets/tasting.webp" alt="Honey tasting table with jars, bread and a wooden dipper" width="1248" height="832" loading="lazy" />
+            </div>
+            <div class="journal-card-body">
+              <p class="journal-meta">In the kitchen · February 2026 · 4 min read</p>
+              <h3>A simple guide to pairing honey with food</h3>
+              <p>From sharp cheese to black coffee, a few pairings that make a jar go further.</p>
+            </div>
+          </a>
+        </div>
+        <div class="stack-cta">
+          <a class="btn btn-ghost" href="/journal">Read the journal <svg viewBox="0 0 20 20" aria-hidden="true"><path d="M3 10h13M11 5l5 5-5 5" /></svg></a>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section--flush">
+      <div class="container">
+        <div class="cta-band" data-reveal>
+          <div>
+            <p class="eyebrow">Ready when you are</p>
+            <h2>Bring a little meadow to your table.</h2>
+            <p>Small batches sell out quickly. Choose a jar, and we will take care of the rest.</p>
+          </div>
+          <div class="cta-actions">
+            <a class="btn btn-honey" href="/shop">Shop the honey <svg viewBox="0 0 20 20" aria-hidden="true"><path d="M3 10h13M11 5l5 5-5 5" /></svg></a>
+            <a class="btn btn-outline-light" href="/contact">Ask a question</a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer" id="footer">
+    <div class="container footer-inner">
+      <div class="footer-brand">
+        
+      <a class="brand brand-light" href="/" aria-label="Honey Lab home">
+        <svg class="brand-mark" viewBox="0 0 28 28" aria-hidden="true">
+          <path d="M14 1.8 24.6 8v12L14 26.2 3.4 20V8Z" fill="#F8C73E" />
+          <path d="M14 7.4 19.6 10.7v6.6L14 20.6 8.4 17.3v-6.6Z" fill="#2A1D0C" />
+          <circle cx="14" cy="14" r="2.4" fill="#F8C73E" />
+        </svg>
+        <span>HONEY&nbsp;LAB</span>
+      </a>
+        <p>Raw honey from our own hives, made slowly and poured by hand.</p>
+      </div>
+      <div class="footer-col">
+        <h4>Explore</h4>
+        <a href="/">Home</a>
+        <a href="/shop">Shop</a>
+        <a href="/services">Services</a>
+        <a href="/bee-farm">Bee Farm</a>
+      </div>
+      <div class="footer-col">
+        <h4>Company</h4>
+        <a href="/about">Our Story</a>
+        <a href="/journal">Journal</a>
+        <a href="/contact">Contact</a>
+        <a href="/shop#faq">Shop FAQ</a>
+      </div>
+      <div class="footer-col">
+        <h4>Visit</h4>
+        <span class="footer-text">Meadow Market, 14 Elm Road</span>
+        <span class="footer-text">Open Fri to Sun, 9–5</span>
+        <a href="mailto:hello@honeylab.example">hello@honeylab.example</a>
+      </div>
+    </div>
+    <div class="container footer-bottom">
+      <span>© 2026 Honey Lab. All rights reserved.</span>
+      <span>Made with care, one jar at a time.</span>
+    </div>
+  </footer>
+
+  <!-- CART -->
+  <div class="cart-overlay" id="cartOverlay" hidden></div>
+  <aside class="cart-drawer" id="cartDrawer" role="dialog" aria-modal="true" aria-label="Your cart" aria-hidden="true">
+    <div class="cart-head">
+      <h2>Your cart</h2>
+      <button class="cart-close" id="cartClose" type="button" aria-label="Close cart">×</button>
+    </div>
+    <div class="cart-body">
+      <p class="cart-empty" id="cartEmpty">Your cart is empty. Add a jar of honey to get started.</p>
+      <ul class="cart-list" id="cartList"></ul>
+    </div>
+    <div class="cart-foot" id="cartFoot">
+      <div class="cart-total"><span>Subtotal</span><strong id="cartSubtotal">$0.00</strong></div>
+      <p class="cart-fine">Secure payment is handled by Stripe. You will get a receipt by email.</p>
+      <button class="btn btn-dark cart-checkout" id="checkoutBtn" type="button">
+        Checkout
+        <svg viewBox="0 0 20 20" aria-hidden="true"><path d="M3 10h13M11 5l5 5-5 5" /></svg>
+      </button>
+      <p class="cart-note" id="cartNote" role="status" aria-live="polite"></p>
+    </div>
+  </aside>
+
+  <script src="/script.js"></script>
+</body>
+</html>

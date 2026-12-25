@@ -1,0 +1,8 @@
+node_modules/
+.wrangler/
+.venv/
+.tmp/
+site.json
+.env
+.env.*
+.DS_Store

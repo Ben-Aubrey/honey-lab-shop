@@ -1,0 +1,262 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Contact — Honey Lab</title>
+  <meta name="description" content="Questions about an order, a gift box, wholesale or a hive for your land? Write to the Honey Lab team." />
+  <meta name="theme-color" content="#f7c63f" />
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 28 28'%3E%3Cpath d='M14 1.8 24.6 8v12L14 26.2 3.4 20V8Z' fill='%232A1D0C'/%3E%3Cpath d='M14 7.4 19.6 10.7v6.6L14 20.6 8.4 17.3v-6.6Z' fill='%23F8C73E'/%3E%3Ccircle cx='14' cy='14' r='2.4' fill='%232A1D0C'/%3E%3C/svg%3E" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400;9..144,500;9..144,600&family=Inter:wght@400;500;600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="/styles.css" />
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+  <div class="scroll-bar" aria-hidden="true"></div>
+
+  <header class="nav" id="nav">
+    <div class="nav-inner">
+      
+      <a class="brand" href="/" aria-label="Honey Lab home">
+        <svg class="brand-mark" viewBox="0 0 28 28" aria-hidden="true">
+          <path d="M14 1.8 24.6 8v12L14 26.2 3.4 20V8Z" fill="#2A1D0C" />
+          <path d="M14 7.4 19.6 10.7v6.6L14 20.6 8.4 17.3v-6.6Z" fill="#F8C73E" />
+          <circle cx="14" cy="14" r="2.4" fill="#2A1D0C" />
+        </svg>
+        <span>HONEY&nbsp;LAB</span>
+      </a>
+
+      <nav class="nav-links" aria-label="Main">
+        <a href="/">Home</a>
+        <a href="/shop">Shop</a>
+        <a href="/services">Services</a>
+        <a href="/bee-farm">Bee Farm</a>
+        <a href="/about">Our Story</a>
+        <a href="/journal">Journal</a>
+        <a href="/contact" class="is-active" aria-current="page">Contact</a>
+      </nav>
+
+      <div class="nav-actions">
+        <button class="icon-btn cart-btn" id="cartBtn" type="button" aria-label="Open cart">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 8h14l-1.2 11.2a1.5 1.5 0 0 1-1.5 1.3H7.7a1.5 1.5 0 0 1-1.5-1.3Z" /><path d="M8.5 8V6.5a3.5 3.5 0 0 1 7 0V8" /></svg>
+          <span class="cart-count" id="cartCount" hidden>0</span>
+        </button>
+        <a class="btn btn-dark btn-sm nav-cta" href="/shop">Shop now</a>
+        <button class="menu-btn" id="menuBtn" type="button" aria-label="Open menu" aria-expanded="false" aria-controls="mobileMenu">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16" /></svg>
+        </button>
+      </div>
+    </div>
+    <nav class="mobile-menu" id="mobileMenu" aria-label="Mobile" hidden>
+      <a href="/">Home</a>
+      <a href="/shop">Shop</a>
+      <a href="/services">Services</a>
+      <a href="/bee-farm">Bee Farm</a>
+      <a href="/about">Our Story</a>
+      <a href="/journal">Journal</a>
+      <a href="/contact" class="is-active" aria-current="page">Contact</a>
+      <a class="btn btn-dark" href="/shop">Shop now <svg viewBox="0 0 20 20" aria-hidden="true"><path d="M3 10h13M11 5l5 5-5 5" /></svg></a>
+    </nav>
+  </header>
+
+  <div class="order-banner" id="orderBanner" role="status" aria-live="polite" hidden>
+    <span class="order-banner-text" id="orderBannerText"></span>
+    <button class="order-banner-close" id="orderBannerClose" type="button" aria-label="Close message">×</button>
+  </div>
+
+  <main id="main">
+    <section class="page-hero">
+      <div class="container page-hero-inner">
+        <nav class="crumbs" aria-label="Breadcrumb">
+          <a href="/">Home</a><span aria-hidden="true">/</span><span aria-current="page">Contact</span>
+        </nav>
+        <p class="eyebrow" data-reveal>Contact</p>
+        <h1 class="page-title" data-reveal style="--d:.06s">Say hello to the lab</h1>
+        <p class="page-lead" data-reveal style="--d:.12s">Questions about an order, a gift box, wholesale or a hive for your land? Send a note and a real person will reply.</p>
+      </div>
+    </section>
+
+    <section class="section section--flush" id="reach-us">
+      <div class="container contact-grid">
+        <div class="contact-info" data-reveal>
+          <p class="eyebrow">Find us</p>
+          <h2>At the market, or by email</h2>
+          <p>We are a small team and often out with the hives. Email is the fastest way to reach us.</p>
+          <div class="contact-item">
+            <span>Market stall</span>
+            <strong>Meadow Market, 14 Elm Road</strong>
+          </div>
+          <div class="contact-item">
+            <span>Opening hours</span>
+            <strong>Friday to Sunday, 9:00–17:00</strong>
+          </div>
+          <div class="contact-item">
+            <span>Email</span>
+            <a href="mailto:hello@honeylab.example">hello@honeylab.example</a>
+          </div>
+          <div class="contact-item">
+            <span>Orders</span>
+            <strong>Include your order number (HL-…) so we can help faster.</strong>
+          </div>
+        </div>
+
+        <div class="contact-form-card" data-reveal style="--d:.08s">
+          <h2>Send a message</h2>
+          <p>Fill this in and your email app will open with the message ready to send.</p>
+          <form id="contactForm" action="mailto:hello@honeylab.example" method="post" enctype="text/plain">
+            <div class="form-row">
+              <div class="field">
+                <label for="cf-name">Your name</label>
+                <input id="cf-name" name="name" type="text" autocomplete="name" required maxlength="80" placeholder="Jane Cooper" />
+              </div>
+              <div class="field">
+                <label for="cf-email">Email address</label>
+                <input id="cf-email" name="email" type="email" autocomplete="email" required maxlength="120" placeholder="jane@example.com" />
+              </div>
+            </div>
+            <div class="field">
+              <label for="cf-subject">Subject</label>
+              <select id="cf-subject" name="subject">
+                <option>Order help</option>
+                <option>Wholesale or gifting</option>
+                <option>Honey tastings and events</option>
+                <option>Pollination partnership</option>
+                <option>Something else</option>
+              </select>
+            </div>
+            <div class="field">
+              <label for="cf-message">Message</label>
+              <textarea id="cf-message" name="message" required maxlength="2000" placeholder="Tell us how we can help."></textarea>
+            </div>
+            <button class="btn btn-dark" type="submit">
+              Send message
+              <svg viewBox="0 0 20 20" aria-hidden="true"><path d="M3 10h13M11 5l5 5-5 5" /></svg>
+            </button>
+            <p class="form-note" id="formNote" role="status" aria-live="polite">We use your details only to answer your message.</p>
+          </form>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section--alt" id="faq">
+      <div class="container">
+        <div class="section-head" data-reveal>
+          <p class="eyebrow">Common questions</p>
+          <h2 class="section-title">Before you write</h2>
+          <svg class="squiggle" viewBox="0 0 140 12" aria-hidden="true"><path d="M2 8C25 2 45 12 70 6S115 2 138 7" /></svg>
+          <p class="section-sub">Quick answers to the notes we get most often.</p>
+        </div>
+        <div class="faq-list" data-reveal>
+          <details open>
+            <summary>How quickly do you reply?</summary>
+            <p>We answer emails on market days, Friday to Sunday. Most notes get a reply within two days.</p>
+          </details>
+          <details>
+            <summary>Can I visit the hives?</summary>
+            <p>Our apiaries are working farms, so visits are by arrangement only. Write to us and we will find a safe date, usually in late spring.</p>
+          </details>
+          <details>
+            <summary>Do you take large gift orders?</summary>
+            <p>Yes. Tell us the number of boxes, the date you need them and any message you want inside. We will send a plan and a price.</p>
+          </details>
+          <details>
+            <summary>Can my café or shop stock your honey?</summary>
+            <p>We supply a small number of cafés and bakeries in small volumes. Use the form and choose Wholesale or gifting.</p>
+          </details>
+          <details>
+            <summary>Where can I buy your honey in person?</summary>
+            <p>At Meadow Market, 14 Elm Road, every Friday to Sunday from 9:00 to 17:00, while stock lasts.</p>
+          </details>
+          <details>
+            <summary>I have a problem with an order. What now?</summary>
+            <p>Email hello@honeylab.example with your order number (HL-…). If you paid through Stripe, your receipt has the same reference.</p>
+          </details>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section--flush">
+      <div class="container">
+        <div class="cta-band" data-reveal>
+          <div>
+            <p class="eyebrow">Prefer to shop first</p>
+            <h2>The collection is one click away.</h2>
+            <p>Three honeys, all raw, all small batch. Payment is secure and handled by Stripe.</p>
+          </div>
+          <div class="cta-actions">
+            <a class="btn btn-honey" href="/shop">Shop the honey <svg viewBox="0 0 20 20" aria-hidden="true"><path d="M3 10h13M11 5l5 5-5 5" /></svg></a>
+            <a class="btn btn-outline-light" href="/services">See our services</a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer" id="footer">
+    <div class="container footer-inner">
+      <div class="footer-brand">
+        
+      <a class="brand brand-light" href="/" aria-label="Honey Lab home">
+        <svg class="brand-mark" viewBox="0 0 28 28" aria-hidden="true">
+          <path d="M14 1.8 24.6 8v12L14 26.2 3.4 20V8Z" fill="#F8C73E" />
+          <path d="M14 7.4 19.6 10.7v6.6L14 20.6 8.4 17.3v-6.6Z" fill="#2A1D0C" />
+          <circle cx="14" cy="14" r="2.4" fill="#F8C73E" />
+        </svg>
+        <span>HONEY&nbsp;LAB</span>
+      </a>
+        <p>Raw honey from our own hives, made slowly and poured by hand.</p>
+      </div>
+      <div class="footer-col">
+        <h4>Explore</h4>
+        <a href="/">Home</a>
+        <a href="/shop">Shop</a>
+        <a href="/services">Services</a>
+        <a href="/bee-farm">Bee Farm</a>
+      </div>
+      <div class="footer-col">
+        <h4>Company</h4>
+        <a href="/about">Our Story</a>
+        <a href="/journal">Journal</a>
+        <a href="/contact">Contact</a>
+        <a href="/shop#faq">Shop FAQ</a>
+      </div>
+      <div class="footer-col">
+        <h4>Visit</h4>
+        <span class="footer-text">Meadow Market, 14 Elm Road</span>
+        <span class="footer-text">Open Fri to Sun, 9–5</span>
+        <a href="mailto:hello@honeylab.example">hello@honeylab.example</a>
+      </div>
+    </div>
+    <div class="container footer-bottom">
+      <span>© 2026 Honey Lab. All rights reserved.</span>
+      <span>Made with care, one jar at a time.</span>
+    </div>
+  </footer>
+
+  <!-- CART -->
+  <div class="cart-overlay" id="cartOverlay" hidden></div>
+  <aside class="cart-drawer" id="cartDrawer" role="dialog" aria-modal="true" aria-label="Your cart" aria-hidden="true">
+    <div class="cart-head">
+      <h2>Your cart</h2>
+      <button class="cart-close" id="cartClose" type="button" aria-label="Close cart">×</button>
+    </div>
+    <div class="cart-body">
+      <p class="cart-empty" id="cartEmpty">Your cart is empty. Add a jar of honey to get started.</p>
+      <ul class="cart-list" id="cartList"></ul>
+    </div>
+    <div class="cart-foot" id="cartFoot">
+      <div class="cart-total"><span>Subtotal</span><strong id="cartSubtotal">$0.00</strong></div>
+      <p class="cart-fine">Secure payment is handled by Stripe. You will get a receipt by email.</p>
+      <button class="btn btn-dark cart-checkout" id="checkoutBtn" type="button">
+        Checkout
+        <svg viewBox="0 0 20 20" aria-hidden="true"><path d="M3 10h13M11 5l5 5-5 5" /></svg>
+      </button>
+      <p class="cart-note" id="cartNote" role="status" aria-live="polite"></p>
+    </div>
+  </aside>
+
+  <script src="/script.js"></script>
+</body>
+</html>

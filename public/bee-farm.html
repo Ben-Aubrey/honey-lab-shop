@@ -1,0 +1,302 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>The Bee Farm — Honey Lab</title>
+  <meta name="description" content="Twelve meadow sites, 480 healthy hives and a year of slow beekeeping. Meet the meadows and the beekeepers behind Honey Lab." />
+  <meta name="theme-color" content="#f7c63f" />
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 28 28'%3E%3Cpath d='M14 1.8 24.6 8v12L14 26.2 3.4 20V8Z' fill='%232A1D0C'/%3E%3Cpath d='M14 7.4 19.6 10.7v6.6L14 20.6 8.4 17.3v-6.6Z' fill='%23F8C73E'/%3E%3Ccircle cx='14' cy='14' r='2.4' fill='%232A1D0C'/%3E%3C/svg%3E" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400;9..144,500;9..144,600&family=Inter:wght@400;500;600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="/styles.css" />
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+  <div class="scroll-bar" aria-hidden="true"></div>
+
+  <header class="nav" id="nav">
+    <div class="nav-inner">
+      
+      <a class="brand" href="/" aria-label="Honey Lab home">
+        <svg class="brand-mark" viewBox="0 0 28 28" aria-hidden="true">
+          <path d="M14 1.8 24.6 8v12L14 26.2 3.4 20V8Z" fill="#2A1D0C" />
+          <path d="M14 7.4 19.6 10.7v6.6L14 20.6 8.4 17.3v-6.6Z" fill="#F8C73E" />
+          <circle cx="14" cy="14" r="2.4" fill="#2A1D0C" />
+        </svg>
+        <span>HONEY&nbsp;LAB</span>
+      </a>
+
+      <nav class="nav-links" aria-label="Main">
+        <a href="/">Home</a>
+        <a href="/shop">Shop</a>
+        <a href="/services">Services</a>
+        <a href="/bee-farm" class="is-active" aria-current="page">Bee Farm</a>
+        <a href="/about">Our Story</a>
+        <a href="/journal">Journal</a>
+        <a href="/contact">Contact</a>
+      </nav>
+
+      <div class="nav-actions">
+        <button class="icon-btn cart-btn" id="cartBtn" type="button" aria-label="Open cart">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 8h14l-1.2 11.2a1.5 1.5 0 0 1-1.5 1.3H7.7a1.5 1.5 0 0 1-1.5-1.3Z" /><path d="M8.5 8V6.5a3.5 3.5 0 0 1 7 0V8" /></svg>
+          <span class="cart-count" id="cartCount" hidden>0</span>
+        </button>
+        <a class="btn btn-dark btn-sm nav-cta" href="/shop">Shop now</a>
+        <button class="menu-btn" id="menuBtn" type="button" aria-label="Open menu" aria-expanded="false" aria-controls="mobileMenu">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16" /></svg>
+        </button>
+      </div>
+    </div>
+    <nav class="mobile-menu" id="mobileMenu" aria-label="Mobile" hidden>
+      <a href="/">Home</a>
+      <a href="/shop">Shop</a>
+      <a href="/services">Services</a>
+      <a href="/bee-farm" class="is-active" aria-current="page">Bee Farm</a>
+      <a href="/about">Our Story</a>
+      <a href="/journal">Journal</a>
+      <a href="/contact">Contact</a>
+      <a class="btn btn-dark" href="/shop">Shop now <svg viewBox="0 0 20 20" aria-hidden="true"><path d="M3 10h13M11 5l5 5-5 5" /></svg></a>
+    </nav>
+  </header>
+
+  <div class="order-banner" id="orderBanner" role="status" aria-live="polite" hidden>
+    <span class="order-banner-text" id="orderBannerText"></span>
+    <button class="order-banner-close" id="orderBannerClose" type="button" aria-label="Close message">×</button>
+  </div>
+
+  <main id="main">
+    <section class="page-hero">
+      <div class="container page-hero-inner">
+        <nav class="crumbs" aria-label="Breadcrumb">
+          <a href="/">Home</a><span aria-hidden="true">/</span><span aria-current="page">Bee Farm</span>
+        </nav>
+        <p class="eyebrow" data-reveal>Bee farm</p>
+        <h1 class="page-title" data-reveal style="--d:.06s">Twelve meadows. One slow rhythm.</h1>
+        <p class="page-lead" data-reveal style="--d:.12s">Our hives stand in wildflower meadows, clover fields and hill ground. Each place gives the honey its own colour, scent and taste.</p>
+        <figure class="page-media" data-reveal style="--d:.16s">
+          <img src="/assets/meadow.webp" alt="Wooden beehives at the edge of a wildflower meadow in golden evening light" width="1248" height="832" />
+        </figure>
+      </div>
+    </section>
+
+    <section class="section" id="keepers">
+      <div class="container split">
+        <figure class="split-media" data-reveal>
+          <img src="/assets/beekeeper.webp" alt="A beekeeper in a cream suit holding a honeycomb frame beside wooden hives" width="1248" height="832" loading="lazy" />
+        </figure>
+        <div class="split-copy" data-reveal style="--d:.08s">
+          <p class="eyebrow">The beekeepers</p>
+          <h2>Quiet work, every week of the year</h2>
+          <p>Someone from our team opens every hive at least once a week through the season. We read the colony like a page: brood, stores, mood, space.</p>
+          <p>We do not chase volume. If a colony is weak, we give it time. If a meadow has a poor flow, we wait for the next one.</p>
+          <ul class="feature-list">
+              <li><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="11" fill="#f7c63f"/><path d="m7.5 12.4 3.2 3.2 5.8-6.4" fill="none" stroke="#2a1d0c" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg><span>Weekly hive checks through the season</span></li>
+              <li><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="11" fill="#f7c63f"/><path d="m7.5 12.4 3.2 3.2 5.8-6.4" fill="none" stroke="#2a1d0c" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg><span>No routine chemical treatments</span></li>
+              <li><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="11" fill="#f7c63f"/><path d="m7.5 12.4 3.2 3.2 5.8-6.4" fill="none" stroke="#2a1d0c" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg><span>Honey always left for winter stores</span></li>
+              <li><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="11" fill="#f7c63f"/><path d="m7.5 12.4 3.2 3.2 5.8-6.4" fill="none" stroke="#2a1d0c" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg><span>Gentle, low-stress handling</span></li>
+            </ul>
+          <a class="text-link" href="/about">Meet the people <svg viewBox="0 0 20 20" aria-hidden="true"><path d="M3 10h13M11 5l5 5-5 5" /></svg></a>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section--alt" id="meadows">
+      <div class="container">
+        <div class="section-head" data-reveal>
+          <p class="eyebrow">Where the hives stand</p>
+          <h2 class="section-title">The meadows</h2>
+          <svg class="squiggle" viewBox="0 0 140 12" aria-hidden="true"><path d="M2 8C25 2 45 12 70 6S115 2 138 7" /></svg>
+          <p class="section-sub">Twelve sites across three areas, all within an hour of the lab.</p>
+        </div>
+        <div class="info-grid">
+          <article class="info-card" data-reveal style="--d:.05s">
+            <p class="info-tag">Three sites</p>
+            <h3>Clover Down</h3>
+            <p>Sweet clover and vetch on low, open ground. Our lightest, mildest honey comes from here.</p>
+            <ul>
+              <li><span>Main flow</span><strong>White clover, vetch</strong></li>
+              <li><span>Taste</span><strong>Light, sweet, creamy</strong></li>
+              <li><span>Harvest</span><strong>Early to mid summer</strong></li>
+            </ul>
+          </article>
+          <article class="info-card" data-reveal style="--d:.13s">
+            <p class="info-tag">Home apiary · Five sites</p>
+            <h3>Elm Valley</h3>
+            <p>The meadows around the lab and our first hives. Wildflowers, lime blossom and orchard trees give our classic wildflower honey.</p>
+            <ul>
+              <li><span>Main flow</span><strong>Wildflowers, lime</strong></li>
+              <li><span>Taste</span><strong>Bright, floral, soft</strong></li>
+              <li><span>Harvest</span><strong>Summer</strong></li>
+            </ul>
+          </article>
+          <article class="info-card" data-reveal style="--d:.21s">
+            <p class="info-tag">Four sites</p>
+            <h3>High Fern Ridge</h3>
+            <p>Higher, later and wilder. Heather and willowherb give a darker honey with a warm, deep finish.</p>
+            <ul>
+              <li><span>Main flow</span><strong>Heather, willowherb</strong></li>
+              <li><span>Taste</span><strong>Rich, malty, deep</strong></li>
+              <li><span>Harvest</span><strong>Late summer</strong></li>
+            </ul>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="year">
+      <div class="container">
+        <div class="section-head" data-reveal>
+          <p class="eyebrow">A year on the farm</p>
+          <h2 class="section-title">Following the bees</h2>
+          <svg class="squiggle" viewBox="0 0 140 12" aria-hidden="true"><path d="M2 8C25 2 45 12 70 6S115 2 138 7" /></svg>
+          <p class="section-sub">The farm calendar is written by the weather and the flowers, not by us.</p>
+        </div>
+        <ol class="timeline" data-reveal>
+          <li>
+            <span class="timeline-label">Early spring</span>
+            <div>
+              <h3>First flights</h3>
+              <p>On warm mornings the bees leave the hive for the first time in months. We clean floors, check stores and watch for a healthy first pollen load.</p>
+            </div>
+          </li>
+          <li>
+            <span class="timeline-label">Late spring</span>
+            <div>
+              <h3>The colony grows</h3>
+              <p>The queen lays at full speed. We add boxes so the hive has room, and we watch the weather as much as the bees.</p>
+            </div>
+          </li>
+          <li>
+            <span class="timeline-label">Summer</span>
+            <div>
+              <h3>The main flow</h3>
+              <p>Meadows are in full flower. This is when most of the year’s honey is made. We keep hives shaded and water close by.</p>
+            </div>
+          </li>
+          <li>
+            <span class="timeline-label">Late summer</span>
+            <div>
+              <h3>Harvest</h3>
+              <p>We take only the surplus and leave enough honey for the bees to winter well. Extraction happens the same day, cold.</p>
+            </div>
+          </li>
+          <li>
+            <span class="timeline-label">Autumn</span>
+            <div>
+              <h3>Getting ready for winter</h3>
+              <p>We check stores and combine weak colonies. Hives are strapped down and lifted off the cold ground.</p>
+            </div>
+          </li>
+          <li>
+            <span class="timeline-label">Winter</span>
+            <div>
+              <h3>Rest</h3>
+              <p>The bees cluster around the queen and eat their stores. We mend equipment, plan the next season and leave the hives in peace.</p>
+            </div>
+          </li>
+        </ol>
+      </div>
+    </section>
+
+    <section class="section section--alt" id="numbers">
+      <div class="container">
+        <div class="section-head" data-reveal>
+          <p class="eyebrow">Pollination, in numbers</p>
+          <h2 class="section-title">Small insects, large work</h2>
+          <svg class="squiggle" viewBox="0 0 140 12" aria-hidden="true"><path d="M2 8C25 2 45 12 70 6S115 2 138 7" /></svg>
+          <p class="section-sub">A single hive can visit two million flowers in one day. That patient work feeds the meadow and fills the jar.</p>
+        </div>
+        <div class="svc-strip" data-reveal>
+          <div><strong>2M</strong><span>Flowers visited per hive, per day</span></div>
+          <div><strong>12</strong><span>Meadow sites</span></div>
+          <div><strong>480+</strong><span>Healthy hives</span></div>
+          <div><strong>0</strong><span>Additives added</span></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section--flush">
+      <div class="container">
+        <div class="cta-band" data-reveal>
+          <div>
+            <p class="eyebrow">From our meadows to your table</p>
+            <h2>Taste the meadows for yourself.</h2>
+            <p>Every jar carries the character of one place and one season.</p>
+          </div>
+          <div class="cta-actions">
+            <a class="btn btn-honey" href="/shop">Shop the honey <svg viewBox="0 0 20 20" aria-hidden="true"><path d="M3 10h13M11 5l5 5-5 5" /></svg></a>
+            <a class="btn btn-outline-light" href="/journal">Read the journal</a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer" id="footer">
+    <div class="container footer-inner">
+      <div class="footer-brand">
+        
+      <a class="brand brand-light" href="/" aria-label="Honey Lab home">
+        <svg class="brand-mark" viewBox="0 0 28 28" aria-hidden="true">
+          <path d="M14 1.8 24.6 8v12L14 26.2 3.4 20V8Z" fill="#F8C73E" />
+          <path d="M14 7.4 19.6 10.7v6.6L14 20.6 8.4 17.3v-6.6Z" fill="#2A1D0C" />
+          <circle cx="14" cy="14" r="2.4" fill="#F8C73E" />
+        </svg>
+        <span>HONEY&nbsp;LAB</span>
+      </a>
+        <p>Raw honey from our own hives, made slowly and poured by hand.</p>
+      </div>
+      <div class="footer-col">
+        <h4>Explore</h4>
+        <a href="/">Home</a>
+        <a href="/shop">Shop</a>
+        <a href="/services">Services</a>
+        <a href="/bee-farm">Bee Farm</a>
+      </div>
+      <div class="footer-col">
+        <h4>Company</h4>
+        <a href="/about">Our Story</a>
+        <a href="/journal">Journal</a>
+        <a href="/contact">Contact</a>
+        <a href="/shop#faq">Shop FAQ</a>
+      </div>
+      <div class="footer-col">
+        <h4>Visit</h4>
+        <span class="footer-text">Meadow Market, 14 Elm Road</span>
+        <span class="footer-text">Open Fri to Sun, 9–5</span>
+        <a href="mailto:hello@honeylab.example">hello@honeylab.example</a>
+      </div>
+    </div>
+    <div class="container footer-bottom">
+      <span>© 2026 Honey Lab. All rights reserved.</span>
+      <span>Made with care, one jar at a time.</span>
+    </div>
+  </footer>
+
+  <!-- CART -->
+  <div class="cart-overlay" id="cartOverlay" hidden></div>
+  <aside class="cart-drawer" id="cartDrawer" role="dialog" aria-modal="true" aria-label="Your cart" aria-hidden="true">
+    <div class="cart-head">
+      <h2>Your cart</h2>
+      <button class="cart-close" id="cartClose" type="button" aria-label="Close cart">×</button>
+    </div>
+    <div class="cart-body">
+      <p class="cart-empty" id="cartEmpty">Your cart is empty. Add a jar of honey to get started.</p>
+      <ul class="cart-list" id="cartList"></ul>
+    </div>
+    <div class="cart-foot" id="cartFoot">
+      <div class="cart-total"><span>Subtotal</span><strong id="cartSubtotal">$0.00</strong></div>
+      <p class="cart-fine">Secure payment is handled by Stripe. You will get a receipt by email.</p>
+      <button class="btn btn-dark cart-checkout" id="checkoutBtn" type="button">
+        Checkout
+        <svg viewBox="0 0 20 20" aria-hidden="true"><path d="M3 10h13M11 5l5 5-5 5" /></svg>
+      </button>
+      <p class="cart-note" id="cartNote" role="status" aria-live="polite"></p>
+    </div>
+  </aside>
+
+  <script src="/script.js"></script>
+</body>
+</html>
