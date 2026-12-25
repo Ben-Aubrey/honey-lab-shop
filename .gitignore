@@ -5,4 +5,5 @@ node_modules/
 site.json
 .env
 .env.*
+.dev.vars
 .DS_Store
