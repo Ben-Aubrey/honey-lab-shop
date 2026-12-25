@@ -7,6 +7,16 @@ The site is a 7-page static site, served by one small serverless function (a Clo
 
 > This is a demo project. The brand, the team names, the reviews, and the contact details are fictional.
 
+## Screenshots
+
+| Home | Shop |
+| --- | --- |
+| ![Home page with a bee, honeycomb, and a jar of honey on a yellow background](docs/screenshots/home.webp) | ![Shop page with three honey products and Add to cart buttons](docs/screenshots/shop.webp) |
+| **Shop with the cart open** | **Bee farm** |
+| ![Cart drawer open over the shop page, with two items and a subtotal](docs/screenshots/shop-cart.webp) | ![Bee farm page with beehives in a flower meadow](docs/screenshots/bee-farm.webp) |
+
+All screenshots come from the live site.
+
 ## What it does
 
 - **7 pages:** Home (`/`), Shop (`/shop`), Services (`/services`), Bee farm (`/bee-farm`), About (`/about`), Journal (`/journal`), and Contact (`/contact`). Each page has its own title, description, and navigation state.
@@ -41,6 +51,8 @@ worker/index.js       Worker: static files + JSON API + Stripe
 wrangler.jsonc        Local dev config (Worker + D1 + assets)
 package.json          Scripts and the wrangler dev dependency
 deploy.json           Sites manifest (entry point and assets folder)
+docs/screenshots/     README screenshots (WebP, from the live site)
+README.md             This file
 ```
 
 ## API
